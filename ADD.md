@@ -22,23 +22,28 @@ Log screen - shows a record of all logged foods (possibly with user-generated no
  - Create paper prototype - 2 days
  - Create wireframe - 1 day
  - Create XCode projects and basic structure - 1 day
+
 ##7/13/15
  - Pare down data to only protein-related - 3 days
  - Format data into JSON - 2 days
  - Write code to load JSON into Realm objects - 1 day
  - Create Food Display screen - 1 day
+
 ##7/20/15
  - Get data to display for individual foods - 2 days
  - Display data in a bar graph - 1 day
  - Design with Sketch - 2 days
+
 ##7/27/15
  - Implement logging feature - 3 days
  - Polish the UI - 2 days
+
 ##8/3/15
  - Create an icon - 1 day
  - Take screenshots - 1 day
  - Write description - 1 day
  - Ship it! - 1 day
+
 ##8/10/15
  - Iterate, reship?
 
