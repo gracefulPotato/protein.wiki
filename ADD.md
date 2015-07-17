@@ -7,10 +7,13 @@ This app targets people of all ages. It will be especially useful to people with
 #Technical
 ##External Services
 [This script I found on Github](https://github.com/gskielian/Data-Sources/blob/master/USDA-Nutrition-Data-CSV/get_everything.sh) for getting nutrition data from the USDA website.
+Also possibly a graphing library for displaying the amino acid data as a bar graph.
 ##Screens
-Search screen - presents a searchable list of all available foods
-Food Display screen - displays protein data for a selected food
-Log screen - shows a record of all logged foods (possibly with user-generated notes)
+Search screen - presents a searchable list of all available foods, tapping a food navigates to Food Display screen, tapping the Log tab navigates to the Log screen.
+
+Food Display screen - displays protein data for a selected food, tapping the "Log it" button adds the food to the log and navigates to the log
+
+Log screen - shows a record of all logged foods (possibly with user-generated notes), tapping the Search tab navigates to the Search screen
 ##View/View Controllers/Classes
 ##Data Models
 
